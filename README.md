@@ -18,9 +18,9 @@ Next.js, TypeScript, Supabase (PostgreSQL with Row-Level Security), WHOOP data i
 | --- | --- |
 | [Passive House Compliance App](https://github.com/kareemelewa2002/passive-house-compliance-app) | Bachelor thesis. Building-physics engine and dashboard in TypeScript that checks envelope assemblies against Passive House criteria across 6 climate zones. |
 | [SSC Meet Portal](https://github.com/kareemelewa2002/ssc-meet-portal) | Sprint Swimming Challenge meet portal: live scoreboard and role-based access for a 6-lane meet. |
-| [Airline Website & Management System](https://github.com/kareemelewa2002/airline) | Airline website with a management back office. |
-| [MicroCosm](https://github.com/kareemelewa2002/MicroCosm) | iOS ARKit simulation of plant anatomy and growth. XR course project. |
-| [Semantic Segmentation Loss Comparison](https://github.com/kareemelewa2002/semantic-segmentation-different-models-loss-comparison) | Comparison of segmentation models and loss functions. |
+| [Airline Satisfaction Analysis](https://github.com/kareemelewa2002/airline) | Passenger satisfaction pipeline: data prep, VADER sentiment features, model training and explainability. Team project. |
+| [MicroCosm](https://github.com/kareemelewa2002/MicroCosm) | Unity AR Foundation / ARKit iOS app simulating plant anatomy and growth. XR course project. |
+| [Semantic Segmentation Loss Comparison](https://github.com/kareemelewa2002/semantic-segmentation-different-models-loss-comparison) | PyTorch comparison of Dice, HD95-inspired, Tversky and combined losses on Oxford-IIIT Pet. |
 | [GWO Multi-Threshold Segmentation](https://github.com/kareemelewa2002/dmet1001-assignment3) | Gray Wolf Optimizer with Otsu's between-class variance for multi-threshold image segmentation. Image Processing course assignment. |
 
 ## Core stack
